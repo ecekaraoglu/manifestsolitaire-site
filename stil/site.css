@@ -47,8 +47,6 @@ body.yasal{align-items:flex-start}
 .metin ul{padding-left:1.25em}
 .metin li{margin-bottom:8px}
 .metin strong{color:var(--deri);font-weight:650}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .metin h2{scroll-margin-top:24px}
 .icindekiler{margin:26px 0 24px;padding:16px 0 12px;border:solid var(--cizgi);border-width:1px 0}
 .icindekiler p{margin:0 0 4px;font-weight:650;color:var(--deri)}
